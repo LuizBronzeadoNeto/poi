@@ -3,7 +3,6 @@ kind: Deployment
 metadata:
   name: cpu
 spec:
-  replicas: 1
   selector:
     matchLabels:
       app: cpu
@@ -17,6 +16,10 @@ spec:
           image: luizbronzeadoneto/cpu-bound:latest
           ports:
             - containerPort: 8000
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "128Mi"
           env:
             - name: LOG_FILE
               value: /logs/cpu.log
