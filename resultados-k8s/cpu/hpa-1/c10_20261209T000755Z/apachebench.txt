@@ -1,0 +1,45 @@
+This is ApacheBench, Version 2.3 <$Revision: 1903618 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 192.168.49.2 (be patient)
+
+
+Server Software:        BaseHTTP/0.6
+Server Hostname:        192.168.49.2
+Server Port:            30001
+
+Document Path:          /
+Document Length:        Variable
+
+Concurrency Level:      10
+Time taken for tests:   121.721 seconds
+Complete requests:      91
+Failed requests:        2
+   (Connect: 0, Receive: 1, Length: 0, Exceptions: 1)
+Total transferred:      12586 bytes
+HTML transferred:       2416 bytes
+Requests per second:    0.75 [#/sec] (mean)
+Time per request:       13375.932 [ms] (mean)
+Time per request:       1337.593 [ms] (mean, across all concurrent requests)
+Transfer rate:          0.10 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       2
+Processing:     0 11089 9444.5   9363   32843
+Waiting:       52 11103 9427.1   9356   32843
+Total:          0 11089 9444.5   9363   32844
+
+Percentage of the requests served within a certain time (ms)
+  50%   9278
+  66%  15450
+  75%  18747
+  80%  20553
+  90%  23493
+  95%  28269
+  98%  32737
+  99%  32844
+ 100%  32844 (longest request)
+
+Finished 91 requests
